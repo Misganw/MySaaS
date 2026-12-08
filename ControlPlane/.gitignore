@@ -1,0 +1,10 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example configuration files
+!.env.example
+
+# .NET build output
+bin/
+obj/

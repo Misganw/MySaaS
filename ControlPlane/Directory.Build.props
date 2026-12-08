@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <!-- Target .NET version -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Enable nullable reference types -->
+    <Nullable>enable</Nullable>
+    <!-- Automatically import common namespaces -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Use the latest C# language supported by the SDK -->
+    <LangVersion>latest</LangVersion>
+    <!-- Generate deterministic build output -->
+    <Deterministic>true</Deterministic>
+    <!-- Enable common code analysis -->
+    <AnalysisLevel>latest</AnalysisLevel>
+    <!-- Do not treat every warning as an error initially -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>
