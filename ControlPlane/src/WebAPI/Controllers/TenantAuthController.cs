@@ -9,15 +9,12 @@ namespace WebAPI.Controllers;
 [Route("api/tenant-auth")]
 public class TenantAuthController : ControllerBase
 {
-    private readonly ITenantAuthenticationService _authenticationService;
+    // private readonly ITenantAuthenticationService _authenticationService;
     private readonly ITenantAuthenticationService _tenantAuthenticationService;
 
-    public TenantAuthController(
-        ITenantAuthenticationService authenticationService,
-        ITenantAuthenticationService tenantAuthenticationService
-    )
+    public TenantAuthController(ITenantAuthenticationService tenantAuthenticationService)
     {
-        _authenticationService = authenticationService;
+        // _authenticationService = authenticationService;
         _tenantAuthenticationService = tenantAuthenticationService;
     }
 

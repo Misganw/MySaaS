@@ -21,8 +21,8 @@ public class User
     public DateTime? LastLoginAtUtc { get; private set; }
 
     // Optional employee association.
-    public Guid? EmployeeId { get; private set; }
-    public Employee? Employee { get; private set; }
+    // public Guid? EmployeeId { get; private set; }
+    // public Employee? Employee { get; private set; }
     public ICollection<UserRole> UserRoles { get; private set; } = new HashSet<UserRole>();
     public ICollection<RefreshToken> RefreshTokens { get; private set; } =
         new HashSet<RefreshToken>();

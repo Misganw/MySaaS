@@ -40,11 +40,11 @@ public static class DependencyInjection
         services.Configure<JwtOptions>(configuration.GetSection("Jwt"));
         services.AddScoped<IPlatformUserRepository, PlatformUserRepository>();
         services.AddScoped<IJwtTokenGenerator, JwtTokenGenerator>();
-        services.AddScoped<IPlatformAuthenticationService, PlatformAuthenticationService>();
+        // services.AddScoped<IPlatformAuthenticationService, PlatformAuthenticationService>();
 
         services.AddScoped<ITenantDatabaseConnectionResolver, TenantDatabaseConnectionResolver>();
 
-        services.AddScoped<ITenantProvisioningService, TenantProvisioningService>();
+        // services.AddScoped<ITenantProvisioningService, TenantProvisioningService>();
         services.AddScoped<ITenantDatabaseMigrator, TenantDatabaseMigrator>();
 
         services.AddScoped<CurrentTenant>();

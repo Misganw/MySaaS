@@ -14,6 +14,7 @@ public static class DependencyInjection
         services.AddScoped<ITenantProvisioningService, TenantProvisioningService>();
 
         services.AddScoped<ITenantAuthenticationService, TenantAuthenticationService>();
+        services.AddScoped<IPlatformAuthenticationService, PlatformAuthenticationService>();
         return services;
     }
 }

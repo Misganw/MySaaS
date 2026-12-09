@@ -2,7 +2,7 @@ using Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace Infrastructure.Persistence.Tenancy.Configurations;
+namespace Infrastructure.Persistence.Configurations.Tenancy;
 
 public class UserConfiguration : IEntityTypeConfiguration<User>
 {
