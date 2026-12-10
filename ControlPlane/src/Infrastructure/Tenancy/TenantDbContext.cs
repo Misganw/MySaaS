@@ -27,7 +27,7 @@ public class TenantDbContext : DbContext
 
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(TenantDbContext).Assembly, type =>
             type.Namespace != null
-            && type.Namespace.StartsWith("Infrastructure.Persistence.Tenancy.Configurations")
+            && type.Namespace.StartsWith("Infrastructure.Persistence.Configurations.Tenancy")
         );
     }
 }

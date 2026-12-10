@@ -24,14 +24,12 @@ public class PlatformAuthController : ControllerBase
     )
     {
         var result = await _authenticationService.LoginAsync(request, cancellationToken);
-
         if (result is null)
         {
             return Unauthorized(
                 new { message = "Invalid email or password, or account is inactive." }
             );
         }
-
         return Ok(result);
     }
 }
